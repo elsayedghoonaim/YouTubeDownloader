@@ -6,8 +6,8 @@ from imageio_ffmpeg import get_ffmpeg_exe
 _ffmpeg_exe = get_ffmpeg_exe()
 FFMPEG_DIR = os.path.dirname(_ffmpeg_exe)
 
-# Default output directory
-DEFAULT_DOWNLOAD_DIR = Path("downloads")
+# Default output directory — resolves to the user's system Downloads folder
+DEFAULT_DOWNLOAD_DIR = Path.home() / "Downloads"
 
 # Base yt-dlp options shared across operations
 BASE_YDL_OPTS = {
