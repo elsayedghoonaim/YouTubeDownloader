@@ -1,0 +1,21 @@
+import os
+from pathlib import Path
+from imageio_ffmpeg import get_ffmpeg_exe
+
+# Resolve the packaged FFmpeg binary from imageio_ffmpeg
+_ffmpeg_exe = get_ffmpeg_exe()
+FFMPEG_DIR = os.path.dirname(_ffmpeg_exe)
+
+# Default output directory
+DEFAULT_DOWNLOAD_DIR = Path("downloads")
+
+# Base yt-dlp options shared across operations
+BASE_YDL_OPTS = {
+    'ffmpeg_location': _ffmpeg_exe,
+    'quiet': True,
+    'no_warnings': True,
+    'noprogress': True, # We handle progress via hooks
+}
+
+# Supported audio conversion formats
+AUDIO_FORMATS = ['mp3', 'm4a', 'wav', 'flac']
