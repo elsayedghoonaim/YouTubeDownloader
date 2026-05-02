@@ -10,7 +10,12 @@ dependencies = [
     "questionary>=2.0.0",
     "arabic-reshaper>=3.0.0",
     "python-bidi>=0.4.2",
+    "customtkinter>=5.2.0",
+    "Pillow>=10.0.0",
+    "requests>=2.31.0",
+    "pyinstaller>=6.3.0",
 ]
 
 [project.scripts]
-ytdl = "ytdl.cli.app:run"
+ytdl-cli = "ytdl.cli.app:run"
+ytdl-gui = "ytdl.gui.app:run"

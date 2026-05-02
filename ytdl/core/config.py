@@ -15,6 +15,7 @@ BASE_YDL_OPTS = {
     'quiet': True,
     'no_warnings': True,
     'noprogress': True, # We handle progress via hooks
+    'color': 'no_color', # Disable ANSI codes so GUI text is clean
 }
 
 # Supported audio conversion formats
